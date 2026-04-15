@@ -4,7 +4,7 @@ After=network.target
 
 [Service]
 Type=simple
-User=<vps-username>
+User=root
 WorkingDirectory=/opt/ehentai_tool
 EnvironmentFile=/opt/ehentai_tool/.env
 ExecStart=/opt/ehentai_tool/venv/bin/python bot.py
