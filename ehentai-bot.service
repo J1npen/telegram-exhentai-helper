@@ -1,0 +1,15 @@
+[Unit]
+Description=EHentai Telegram Bot
+After=network.target
+
+[Service]
+Type=simple
+User=<vps-username>
+WorkingDirectory=/opt/ehentai_tool
+EnvironmentFile=/opt/ehentai_tool/.env
+ExecStart=/opt/ehentai_tool/venv/bin/python bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
