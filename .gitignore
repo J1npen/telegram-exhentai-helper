@@ -1,0 +1,13 @@
+# 虚拟环境
+venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 运行时数据（含敏感信息）
+config.yaml
+state.json
+users_data.json
+.env
